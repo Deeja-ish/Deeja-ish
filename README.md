@@ -15,7 +15,7 @@ Backend Engineering • Machine Learning • NLP • Industrial AI
 
 ## 📫 Connect With Me
 - LinkedIn: https://www.linkedin.com/in/khadija-ismail-211223293  
-- Twitter/X: https://x.com/reactwithdee
+- Twitter/X: https://x.com/chemwithdee
 - Kaggle: https://www.kaggle.com/deeeja
 - Email: khadijaismail696@gmail.com  
 
